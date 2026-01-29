@@ -12,3 +12,8 @@ FILTER(
     ),
     [Jour Semaine] <= 5  -- Filtre pour exclure les samedis (6) et dimanches (7)
 )`
+
+# Variabiliser l'accès à un fichier Excel en local via les paramètres dans Power Query
+<img width="566" height="430" alt="image" src="https://github.com/user-attachments/assets/e747eda3-c19b-4a5d-952f-17145739b7ff" />
+<img width="754" height="563" alt="image" src="https://github.com/user-attachments/assets/eb25a9cc-ac3a-4f45-8e02-50a54a3a3b4f" />
+
