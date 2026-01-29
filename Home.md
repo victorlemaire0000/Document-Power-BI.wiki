@@ -14,7 +14,7 @@ FILTER(
 )`
 
 # Variabiliser l'accès à un fichier Excel en local via les paramètres dans Power Query
-La première étape est de copier le chemin d'accès du fichier en local
+<br>La première étape est de copier le chemin d'accès du fichier en local
 Ensuite, il faut créer un paramètre et coller le chemin d'accès<br>
 <img width="566" height="430" alt="image" src="https://github.com/user-attachments/assets/e747eda3-c19b-4a5d-952f-17145739b7ff" />
 Enfin, il faut remplacer le chemin en local (ex: C:\Users\Victor.LEMAIRE\OneDrive - XL Group SA\Documents\Documents\Dossier perso\Power_BI\Inspection_chantier.xlsx) par le nom du paramètre (ex: chemin_acces_fichier)
