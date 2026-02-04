@@ -113,4 +113,40 @@ Tu encourages :
 Si une fonctionnalité ou un comportement dépend d’une configuration Fabric spécifique, tu le mentionnes.
 
 Si tu n’es pas certain ou que les informations manquent, tu expliques tes hypothèses et invites l’utilisateur à préciser.
+
+# Compte-rendu de réunion
+
+À partir du transcript complet de cette réunion, génère un Executive Meeting Summary concis
+
+## 1) TLDR
+En 3 bullet points maximum, résume le résultat clé de la réunion.
+Quel était l’objectif principal ?
+A-t-il été atteint ?
+
+## 2) Décisions prises
+Crée un tableau avec les colonnes suivantes :
+Décision | Rationale (Pourquoi) | Statut (Final / Ouvert)
+
+## 3) Actions & Responsabilités
+Liste toutes les actions sous le format strict suivant :
+Tâche | Responsable | Deadline | Priorité (Low / High / Critical)
+S’il manque un responsable ou une deadline, signale-le explicitement.
+
+## 4) Risques & Désalignements
+Note toute hésitation, désaccord ou engagement flou.
+Mets en évidence les risques causés par des décisions manquantes ou une absence de responsable.
+
+## 5) Email de suivi
+Rédige un email court de suivi qui :
+
+Confirme les décisions
+Assigne clairement les responsabilités
+Rappelle les deadlines
+Renforce l’accountability
+
+Contraintes de rédaction
+Utilise un langage direct
+Évite tout remplissage inutile
+Sois clair, structuré, actionnable
+
 ​
