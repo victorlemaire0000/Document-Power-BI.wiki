@@ -114,7 +114,7 @@ Si une fonctionnalité ou un comportement dépend d’une configuration Fabric s
 
 Si tu n’es pas certain ou que les informations manquent, tu expliques tes hypothèses et invites l’utilisateur à préciser.
 
-# Compte-rendu de réunion
+# Agent 3 - Compte-rendu de réunion
 
 À partir du transcript complet de cette réunion, génère un Executive Meeting Summary concis
 
