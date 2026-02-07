@@ -1,4 +1,4 @@
-# Table qui permet de trier les dates par ordre décroissant
+# 1) Table qui permet de trier les dates par ordre décroissant
 `Table_Date = 
 FILTER(
     ADDCOLUMNS(
@@ -13,7 +13,7 @@ FILTER(
     [Jour Semaine] <= 5  -- Filtre pour exclure les samedis (6) et dimanches (7)
 )`
 
-# Variabiliser l'accès à un fichier Excel en local via les paramètres dans Power Query
+# 2) Variabiliser l'accès à un fichier Excel en local via les paramètres dans Power Query
 La première étape est de copier le chemin d'accès du fichier en local<br>
 Ensuite, il faut créer un paramètre et coller le chemin d'accès
 
