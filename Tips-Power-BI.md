@@ -1,6 +1,6 @@
 # 1) Comment faire du versionning dans Power BI
 
-Le versionning dans Power BI devient simple avec l'utilisation du format **PBIP (Power BI Project Files)** et d'un système de gestion de versions comme **Git**.
+Le versionning dans Power BI devient simple avec l'utilisation du format **PBIP (Power BI Project Files)** et d'un système de gestion de versions comme **Git**. https://www.youtube.com/watch?v=FersORVL4lk
 
 
 ## Installer Git, GitHub Desktop et Visual Studio Code
@@ -36,8 +36,6 @@ Dans GitHub Desktop :
     2. Modifier le rapport
     3. Vérifier les fichiers modifiés dans GitHub Desktop
     4. Commit + Push
-
-https://www.youtube.com/watch?v=FersORVL4lk
 
 # 2) Table qui permet de trier les dates par ordre décroissant
 `Table_Date = 
