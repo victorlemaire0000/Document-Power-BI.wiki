@@ -19,7 +19,7 @@ Il faut cliquer sur la vue DAX et ensuite sélectionner la table, les requêtes 
 
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/ea6d5278-be68-4130-a26c-568737db3698" />
 
-# 3) Rechercher les anomalies des données et les statistiques des données
+# 3) Profiler des données dans Power BI (Rechercher les anomalies des données et les statistiques des données)
 
 Cliquez sur Afficher dans le ruban, puis vous avez le choix entre plusieurs options sous Aperçu des données. Pour comprendre les anomalies et les statistiques des données, sélectionnez les options Distribution des colonnes, Qualité de la colonne et Profil de colonne. L’illustration suivante montre les statistiques qui s’affiche.
 
