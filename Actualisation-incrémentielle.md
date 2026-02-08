@@ -1,3 +1,5 @@
+# Configurer l’actualisation incrémentielle et les données en temps réel
+
 https://learn.microsoft.com/fr-fr/power-bi/connect-data/incremental-refresh-configure
 
 Dans Définir les plages d’actualisation et d’importation,>Actualisez de manière incrémentielle cette table en déplaçant le curseur sur Activé. Si le curseur est désactivé, cela signifie que l’expression Power Query pour la table n’inclut pas de filtre basé sur les paramètres RangeStart et RangeEnd.
