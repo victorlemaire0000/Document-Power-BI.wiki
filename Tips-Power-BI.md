@@ -1,8 +1,41 @@
 # 1) Comment faire du versionning dans Power BI
 
-Installer Git et Github et VS code
+Le versionning dans Power BI devient simple avec l'utilisation du format **PBIP (Power BI Project Files)** et d'un système de gestion de versions comme **Git**.
 
-Sauvegarder les fichiers en "pibp"
+
+## Installer Git, GitHub Desktop et Visual Studio Code
+
+*   [Git](<https://git-scm.com/downloads>) : Moteur de versionning
+*   [GitHub Desktop](<https://desktop.github.com/>) : Interface visuelle pour gérer les commits/branches
+*   [VS Code](<https://code.visualstudio.com/>) : Extension Power BI - lecture et édition des fichiers PBIP
+
+## Activer et utiliser le format PBIP dans Power BI
+
+Le format **.pbip** permet de sauvegarder un rapport Power BI sous forme de fichiers et dossiers structurés :
+
+*   `Report/`
+*   `Model/`
+*   `Connections/`
+*   `Datasets/`
+
+Choisir un **dossier vide** (important).  
+Power BI créera automatiquement les sous-dossiers nécessaires.
+
+## Mettre en place le versionning Git
+
+Dans GitHub Desktop :
+
+1.  File > New Repository
+2.  Sélectionner le dossier PBIP
+3.  Nommer le projet
+4.  Cliquer **Create Repository**
+
+## Workflow recommandé (Git + PBIP)
+
+    1. Ouvrir le fichier .pibp dans Power BI Desktop
+    2. Modifier le rapport
+    3. Vérifier les fichiers modifiés dans GitHub Desktop
+    4. Commit + Push
 
 https://www.youtube.com/watch?v=FersORVL4lk
 
