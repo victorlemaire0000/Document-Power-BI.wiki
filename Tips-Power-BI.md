@@ -1,5 +1,11 @@
 # 1) Comment faire du versionning dans Power BI
 
+Installer Git et Github et VS code
+
+Sauvegarder les fichiers en "pibp"
+
+https://www.youtube.com/watch?v=FersORVL4lk
+
 # 2) Table qui permet de trier les dates par ordre décroissant
 `Table_Date = 
 FILTER(
