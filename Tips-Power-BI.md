@@ -1,4 +1,6 @@
-# 1) Table qui permet de trier les dates par ordre décroissant
+# 1) Comment faire du versionning dans Power BI
+
+# 2) Table qui permet de trier les dates par ordre décroissant
 `Table_Date = 
 FILTER(
     ADDCOLUMNS(
@@ -13,13 +15,13 @@ FILTER(
     [Jour Semaine] <= 5  -- Filtre pour exclure les samedis (6) et dimanches (7)
 )`
 
-# 2) Obtenir des informations sur les colonnes d'une table
+# 3) Obtenir des informations sur les colonnes d'une table
 
 Il faut cliquer sur la vue DAX et ensuite sélectionner la table, les requêtes rapides puis afficher les statistiques de colonne.
 
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/ea6d5278-be68-4130-a26c-568737db3698" />
 
-# 3) Profiler des données dans Power BI (Rechercher les anomalies des données et les statistiques des données)
+# 4) Profiler des données dans Power BI (Rechercher les anomalies des données et les statistiques des données)
 
 Cliquez sur Afficher dans le ruban, puis vous avez le choix entre plusieurs options sous Aperçu des données. Pour comprendre les anomalies et les statistiques des données, sélectionnez les options Distribution des colonnes, Qualité de la colonne et Profil de colonne. L’illustration suivante montre les statistiques qui s’affiche.
 
