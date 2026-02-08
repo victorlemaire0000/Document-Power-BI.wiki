@@ -36,46 +36,53 @@ IF (
 
 <img width="624" height="369" alt="image" src="https://github.com/user-attachments/assets/32ae9b13-6418-4a2f-84b6-55163c652362" />
 
+Dans le service Power BI, accédez à la page Sécurité en sélectionnant le menu Plus d’options (...) pour le modèle sémantique et affectez des membres ou des groupes à leurs rôles appropriés.
+
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/a6ee8c68-8f1c-4c67-a03f-60e496e417ec" />
+
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/77d21b26-12f2-4484-a1b7-a7a19cd7f8b4" />
+
+
 # 2) OLS (Object-Level Security)
 
-a sécurité au niveau des objets (OLS) permet aux auteurs de modèles de sécuriser des tables ou des colonnes spécifiques à partir des visionneuses de rapports. Par exemple, une colonne qui contient des données personnelles peut être restreinte pour que seuls certains visiteurs puissent la consulter et interagir avec elle. Par ailleurs, vous pouvez également restreindre les noms d’objet et les métadonnées. Cette couche de sécurité ajoutée empêche les utilisateurs sans les niveaux d’accès appropriés de découvrir des informations personnelles critiques ou sensibles telles que les données personnelles des employés ou des documents financiers. Pour les visiteurs qui n’ont pas l’autorisation nécessaire, les tables ou les colonnes sécurisées n’existent pas.
+La sécurité au niveau des objets (OLS) permet aux auteurs de modèles de sécuriser des tables ou des colonnes spécifiques à partir des visionneuses de rapports. Par exemple, une colonne qui contient des données personnelles peut être restreinte pour que seuls certains visiteurs puissent la consulter et interagir avec elle. Par ailleurs, vous pouvez également restreindre les noms d’objet et les métadonnées. Cette couche de sécurité ajoutée empêche les utilisateurs sans les niveaux d’accès appropriés de découvrir des informations personnelles critiques ou sensibles telles que les données personnelles des employés ou des documents financiers. Pour les visiteurs qui n’ont pas l’autorisation nécessaire, les tables ou les colonnes sécurisées n’existent pas.
 
-Créer un rapport qui utilise OLS
+## Créer un rapport qui utilise OLS
+
 Comme la sécurité au niveau des lignes (RLS), OLS est également défini au sein des rôles de modèle. Actuellement, vous ne pouvez pas créer de définitions OLS en mode natif dans Power BI Desktop. Pour créer des rôles sur des modèles sémantiques Power BI Desktop, utilisez des [outils externes](https://learn.microsoft.com/fr-fr/power-bi/transform-model/desktop-external-tools) comme l’[Éditeur tabulaire](https://tabulareditor.com/).
 
-Configurer la sécurité au niveau objet avec l’éditeur tabulaire
-Dans Power BI Desktop, [créez le modèle](https://learn.microsoft.com/fr-fr/fabric/security/service-admin-row-level-security#define-roles-and-rules-in-power-bi-desktop) et les rôles qui définissent vos règles OLS.
+1. Dans Power BI Desktop, créez un rôle qui définit notre règle OLS.
 
-Dans le ruban Outils externes , sélectionnez Éditeur tabulaire. Si vous ne voyez pas le bouton Éditeur tabulaire, installez le [programme](https://tabulareditor.com/). Lorsque vous êtes ouvert, l’éditeur tabulaire se connecte automatiquement à votre modèle.
+2. Dans le ruban Outils externes , sélectionnez Éditeur tabulaire. Si vous ne voyez pas le bouton Éditeur tabulaire, installez le [programme](https://tabulareditor.com/). Lorsque vous êtes ouvert, l’éditeur tabulaire se connecte automatiquement à votre modèle.
 
-Capture d’écran du menu Outils externes.
+<img width="625" height="175" alt="image" src="https://github.com/user-attachments/assets/856e6de2-7de1-4f10-897d-1b8b4e40dcef" />
 
-Dans la vue Modèle , sélectionnez le menu déroulant sous Rôles. Les rôles que vous avez créés à l’étape 1 s’affichent.
+3. Dans la vue Modèle , sélectionnez le menu déroulant sous Rôles. Le rôle qu'on a créé à l’étape 1 s’affichent.
 
-Capture d’écran des noms de rôle affichés sous le dossier Rôles dans la vue Modèle.
+<img width="833" height="577" alt="image" src="https://github.com/user-attachments/assets/2635531c-dc28-4de3-b0f8-1b56dc4fcf94" />
 
-Sélectionnez le rôle pour lequel vous voulez activer une définition OLS et développez les Autorisations de table.
+4. Sélectionnez le rôle pour lequel vous voulez activer une définition OLS et développez les Autorisations de table.
 
-Capture d’écran montrant où accéder aux autorisations de table pour OLS.
+<img width="928" height="344" alt="image" src="https://github.com/user-attachments/assets/fd9476cd-4fb4-4f98-9bfb-c705b44732cf" />
 
-Définissez les autorisations pour la table ou la colonne sur Aucune ou Lire.
+5. Définissez les autorisations pour la table ou la colonne sur Aucune ou Lire.
 
 Aucun : OLS est appliqué et la table ou la colonne est masquée de ce rôle. Lecture : la table ou la colonne est visible pour ce rôle.
 
-[Pour sécuriser la table entière](https://learn.microsoft.com/fr-fr/fabric/security/service-admin-object-level-security?tabs=table#tabpanel_1_table)
-[Pour sécuriser une colonne spécifique](https://learn.microsoft.com/fr-fr/fabric/security/service-admin-object-level-security?tabs=table#tabpanel_1_column)
-Définissez les catégories sous Autorisations de table sur Aucun.
+**Pour sécuriser la table entière** : Définissez les catégories sous Autorisations de table sur Aucun.
 
-Capture d’écran de la définition de la règle OLS sur Aucune pour la table entière.
+<img width="900" height="300" alt="image" src="https://github.com/user-attachments/assets/382cb34c-ba94-4d27-8a7c-537e63918bcf" />
 
-Après avoir défini OLS pour les rôles, enregistrez vos modifications.
+**Pour sécuriser une colonne spécifique** : Sélectionnez la catégorie et définissez la Sécurité au niveau des objets sur Aucune.
 
-Capture d’écran de l’enregistrement des définitions de rôle.
+<img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/36ff9427-f324-4b54-92fd-834ecec8680e" />
 
-Dans Power BI Desktop, publiez votre modèle sémantique sur le service Power BI.
+6. Après avoir défini OLS pour les rôles, enregistrez vos modifications.
 
-Dans le service Power BI, accédez à la page Sécurité en sélectionnant le menu Plus d’options (...) pour le modèle sémantique et affectez des membres ou des groupes à leurs rôles appropriés.
+<img width="541" height="387" alt="image" src="https://github.com/user-attachments/assets/c63eb0d0-bd2d-4c0b-9333-fe81cb4dbd06" />
+
+7. Dans Power BI Desktop, publiez votre modèle sémantique sur le service Power BI.
+
+8. Dans le service Power BI, accédez à la page Sécurité en sélectionnant le menu Plus d’options (...) pour le modèle sémantique et affectez des membres ou des groupes à leurs rôles appropriés.
 
 Les règles OLS sont désormais définies. Les utilisateurs sans l’autorisation requise reçoivent un message indiquant que le champ est introuvable pour tous les visuels de rapport à l’aide de ce champ.
-
-Capture d’écran du message d’erreur indiquant que cette colonne est introuvable ou ne peut pas être utilisée dans cette expression.
