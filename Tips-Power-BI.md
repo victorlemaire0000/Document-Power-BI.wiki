@@ -23,10 +23,3 @@ Enfin, il faut remplacer le chemin en local (ex: C:\Users\Victor.LEMAIRE\OneDriv
 Pour plus d'explication, voir la vidéo <https://www.youtube.com/watch?v=XZi2KoiJMnA&t=207s>
 
 # 3) Versioning Power BI
-
-# 4) RLS (Row-Level Security)
-Pour définir des rôles de sécurité :
-1. Importez les données dans votre rapport Power BI Desktop ou configurez une connexion DirectQuery.
-2. Sous l’onglet **Modélisation**, sélectionnez **Gérer les rôles**.
-
-# 5) OLS (Object-Level Security)
