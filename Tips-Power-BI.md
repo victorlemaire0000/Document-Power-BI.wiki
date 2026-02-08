@@ -12,3 +12,9 @@ FILTER(
     ),
     [Jour Semaine] <= 5  -- Filtre pour exclure les samedis (6) et dimanches (7)
 )`
+
+# 2) Obtenir des informations sur les colonnes d'une table
+
+Il faut cliquer sur la vue DAX et ensuite sélectionner la table, les requêtes rapides puis les statistiques de colonnes.
+
+<img width="2492" height="1352" alt="image" src="https://github.com/user-attachments/assets/ea6d5278-be68-4130-a26c-568737db3698" />
