@@ -4,20 +4,20 @@ Pour définir des rôles de sécurité :
 1. Importez les données dans votre rapport Power BI Desktop ou configurez une connexion DirectQuery.
 2. Sous l’onglet **Modélisation**, sélectionnez **Gérer les rôles**.
 
-![powerbi-desktop-security.png](attachment:0561c7ef-9082-48e3-bdac-c27b9bcd17aa:powerbi-desktop-security.png)
+<img width="886" height="128" alt="image" src="https://github.com/user-attachments/assets/6a253460-6a06-4c71-bf00-a56e78ce8489" />
 
 Dans la fenêtre **Gérer les rôles**, sélectionnez **Nouveau** pour créer un rôle.
 
-![powerbi-security-newrole.png](attachment:9548e211-6561-478d-99f8-796cb2b5306b:powerbi-security-newrole.png)
+<img width="624" height="359" alt="image" src="https://github.com/user-attachments/assets/4864b69c-8589-4a4d-8da1-cafa30bee60d" />
 
 Sous **Rôles**, fournissez un nom pour le rôle, puis sélectionnez Entrée.
 
-![powerbi-security-renamerole.png](attachment:1949711b-5032-48f2-a236-4ab7b9d0ce7a:powerbi-security-renamerole.png)
+<img width="195" height="153" alt="image" src="https://github.com/user-attachments/assets/126996b9-9fad-48d0-81dc-b2f6a3778097" />
 
 1. Sous **Sélectionner des tables**, sélectionnez la table à laquelle vous souhaitez appliquer un filtre de sécurité au niveau des lignes.
 2. Sous **Filtrer les données**, utilisez l’éditeur par défaut pour définir vos rôles. Les expressions créées retournent une valeur true ou false.
 
-![powerbi-security-defaulteditor.png](attachment:3a94c058-8a86-403c-95ca-b32bcb21d59b:powerbi-security-defaulteditor.png)
+<img width="624" height="361" alt="image" src="https://github.com/user-attachments/assets/8bbc3b74-3de3-4c9d-8c1c-5a9eb881743c" />
 
 Si vous le souhaitez, sélectionnez **Basculer vers l’éditeur DAX** pour passer à l’éditeur DAX afin de définir votre rôle. Les expressions DAX renvoient une valeur true ou false. Par exemple : `[Entity ID] = “Value”`. L’éditeur DAX est complet avec la saisie semi-automatique pour les formules (IntelliSense). Vous pouvez sélectionner la coche au-dessus de la zone d’expression pour valider l’expression et la touche X au-dessus de la zone d’expression pour rétablir les modifications.
 
@@ -34,6 +34,6 @@ IF (
 )
 ```
 
-![powerbi-security-daxeditor.png](attachment:831df8ba-aea9-4fd5-b993-1fad5145886b:powerbi-security-daxeditor.png)
+<img width="624" height="369" alt="image" src="https://github.com/user-attachments/assets/32ae9b13-6418-4a2f-84b6-55163c652362" />
 
 # 2) OLS (Object-Level Security)
