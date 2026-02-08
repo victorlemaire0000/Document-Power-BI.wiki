@@ -25,4 +25,4 @@ Cliquez sur Afficher dans le ruban, puis vous avez le choix entre plusieurs opti
 
 Les paramètres Qualité de la colonne et Distribution des colonnes sont illustrés dans les graphiques au-dessus des colonnes de données. Le paramètre Qualité de la colonne affiche les pourcentages de données valides, erronées et vides. Dans une situation idéale, vous souhaitez que 100 % des données soient valides.
 
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/c541f8cd-b8a6-4b33-9c27-518d3854f091" />
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/c541f8cd-b8a6-4b33-9c27-518d3854f091" />
