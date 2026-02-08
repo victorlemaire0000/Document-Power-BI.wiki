@@ -1,4 +1,4 @@
-# Variabiliser l'accès à un fichier Excel en local via les paramètres dans Power Query
+# 1) Variabiliser l'accès à un fichier Excel en local via les paramètres dans Power Query
 La première étape est de copier le chemin d'accès du fichier en local<br>
 Ensuite, il faut créer un paramètre et coller le chemin d'accès
 
@@ -7,7 +7,7 @@ Enfin, il faut remplacer le chemin en local (ex: C:\Users\Victor.LEMAIRE\OneDriv
 <img width="1145" height="446" alt="image" src="https://github.com/user-attachments/assets/21e0f049-fbf2-47b0-98c5-1b1af26686f3" /><br>
 Pour plus d'explication, voir la vidéo <https://www.youtube.com/watch?v=XZi2KoiJMnA&t=207s>
 
-# Configurer l’actualisation incrémentielle et les données en temps réel
+# 2) Configurer l’actualisation incrémentielle et les données en temps réel
 
 https://learn.microsoft.com/fr-fr/power-bi/connect-data/incremental-refresh-configure
 
