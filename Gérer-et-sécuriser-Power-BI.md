@@ -97,7 +97,7 @@ Par défaut, l’accès à l’ensemble des tables et colonnes de modèle n’es
 
 Après avoir ajouté les règles OLS, vous pouvez publier le modèle dans le service Power BI. Mappez les comptes et les groupes de sécurité aux rôles à l’aide du même processus pour la SNL.
 
-<createOrReplace
+`createOrReplace
     role 'All Employees (no HR)'
         tablePermission Employee
-            columnPermission Salary = none>
+            columnPermission Salary = none`
