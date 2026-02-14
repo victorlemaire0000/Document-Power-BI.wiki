@@ -86,3 +86,9 @@ Aucun : OLS est appliqué et la table ou la colonne est masquée de ce rôle. Le
 8. Dans le service Power BI, accédez à la page Sécurité en sélectionnant le menu Plus d’options (...) pour le modèle sémantique et affectez des membres ou des groupes à leurs rôles appropriés.
 
 Les règles OLS sont désormais définies. Les utilisateurs sans l’autorisation requise reçoivent un message indiquant que le champ est introuvable pour tous les visuels de rapport à l’aide de ce champ.
+
+Ou 
+
+Lors de la première ouverture de la vue TMDL, l’éditeur de code est vide. Vous pouvez scripter tout objet de modèle sémantique tel qu’une table, une mesure, une colonne ou un rôle en sélectionnant les objets dans le volet Données (sachant que vous pouvez trouver le Rôle dans la vue Modèle) et en les faisant glisser dans l’éditeur de code.
+
+<img width="1363" height="1222" alt="image" src="https://github.com/user-attachments/assets/a3abbbc6-cbb2-41ab-88e7-676f5227bba0" />
