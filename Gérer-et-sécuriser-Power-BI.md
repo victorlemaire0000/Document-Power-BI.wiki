@@ -91,4 +91,4 @@ Ou
 
 Lors de la première ouverture de la vue TMDL, l’éditeur de code est vide. Vous pouvez scripter tout objet de modèle sémantique tel qu’une table, une mesure, une colonne ou un rôle en sélectionnant les objets dans le volet Données (sachant que vous pouvez trouver le Rôle dans la vue Modèle) et en les faisant glisser dans l’éditeur de code.
 
-<img width="1363" height="1222" alt="image" src="https://github.com/user-attachments/assets/a3abbbc6-cbb2-41ab-88e7-676f5227bba0" />
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/a3abbbc6-cbb2-41ab-88e7-676f5227bba0" />
