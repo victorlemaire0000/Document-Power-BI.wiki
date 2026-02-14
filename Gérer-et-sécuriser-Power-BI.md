@@ -91,4 +91,13 @@ Ou
 
 Lors de la première ouverture de la vue TMDL, l’éditeur de code est vide. Vous pouvez scripter tout objet de modèle sémantique tel qu’une table, une mesure, une colonne ou un rôle en sélectionnant les objets dans le volet Données (sachant que vous pouvez trouver le Rôle dans la vue Modèle) et en les faisant glisser dans l’éditeur de code.
 
-<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/a3abbbc6-cbb2-41ab-88e7-676f5227bba0" />
+<img width="600" height="566" alt="image" src="https://github.com/user-attachments/assets/0eef5f3e-adfd-47f7-bbff-bdcf5f56111b" />
+
+Par défaut, l’accès à l’ensemble des tables et colonnes de modèle n’est pas limité. Vous pouvez définir cet accès sur Aucun ou Lecture. Lorsque l’accès est défini sur Aucun, les utilisateurs associés au rôle ne peuvent pas accéder à l’objet. Lorsque l’accès est défini sur Lecture, les utilisateurs associés au rôle peuvent accéder à l’objet. Lorsque vous limitez l’accès à des colonnes spécifiques, vérifiez que l’accès à la table n’est pas défini sur Aucun.
+
+Après avoir ajouté les règles OLS, vous pouvez publier le modèle dans le service Power BI. Mappez les comptes et les groupes de sécurité aux rôles à l’aide du même processus pour la SNL.
+
+<createOrReplace
+    role 'All Employees (no HR)'
+        tablePermission Employee
+            columnPermission Salary = none>
