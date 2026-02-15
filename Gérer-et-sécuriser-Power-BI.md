@@ -73,21 +73,11 @@ Aucun : OLS est appliqué et la table ou la colonne est masquée de ce rôle. Le
 
 <img width="900" height="300" alt="image" src="https://github.com/user-attachments/assets/382cb34c-ba94-4d27-8a7c-537e63918bcf" />
 
-**Pour sécuriser une colonne spécifique** : Sélectionnez la catégorie et définissez la Sécurité au niveau des objets sur Aucune.
+**1er méthode pour sécuriser une colonne spécifique** : Sélectionnez la catégorie et définissez la Sécurité au niveau des objets sur Aucune.
 
 <img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/36ff9427-f324-4b54-92fd-834ecec8680e" />
 
-6. Après avoir défini OLS pour les rôles, enregistrez vos modifications.
-
-<img width="541" height="387" alt="image" src="https://github.com/user-attachments/assets/c63eb0d0-bd2d-4c0b-9333-fe81cb4dbd06" />
-
-7. Dans Power BI Desktop, publiez votre modèle sémantique sur le service Power BI.
-
-8. Dans le service Power BI, accédez à la page Sécurité en sélectionnant le menu Plus d’options (...) pour le modèle sémantique et affectez des membres ou des groupes à leurs rôles appropriés.
-
-Les règles OLS sont désormais définies. Les utilisateurs sans l’autorisation requise reçoivent un message indiquant que le champ est introuvable pour tous les visuels de rapport à l’aide de ce champ.
-
-Ou 
+**2e méthode pour sécuriser une colonne spécifique**
 
 Lors de la première ouverture de la vue TMDL, l’éditeur de code est vide. Vous pouvez scripter tout objet de modèle sémantique tel qu’une table, une mesure, une colonne ou un rôle en sélectionnant les objets dans le volet Données (sachant que vous pouvez trouver le Rôle dans la vue Modèle) et en les faisant glisser dans l’éditeur de code.
 
@@ -101,3 +91,13 @@ Après avoir ajouté les règles OLS, vous pouvez publier le modèle dans le ser
     role 'All Employees (no HR)'
         tablePermission Employee
             columnPermission Salary = none`
+
+6. Après avoir défini OLS pour les rôles, enregistrez vos modifications.
+
+<img width="541" height="387" alt="image" src="https://github.com/user-attachments/assets/c63eb0d0-bd2d-4c0b-9333-fe81cb4dbd06" />
+
+7. Dans Power BI Desktop, publiez votre modèle sémantique sur le service Power BI.
+
+8. Dans le service Power BI, accédez à la page Sécurité en sélectionnant le menu Plus d’options (...) pour le modèle sémantique et affectez des membres ou des groupes à leurs rôles appropriés.
+
+Les règles OLS sont désormais définies. Les utilisateurs sans l’autorisation requise reçoivent un message indiquant que le champ est introuvable pour tous les visuels de rapport à l’aide de ce champ.
