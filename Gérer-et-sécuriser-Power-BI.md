@@ -1,4 +1,4 @@
-# 1) RLS (Row-Level Security)
+# 1) RLS (Row-Level Security) / SNL en fr
 
 Pour définir des rôles de sécurité :
 1. Importez les données dans votre rapport Power BI Desktop ou configurez une connexion DirectQuery.
@@ -43,7 +43,7 @@ Dans le service Power BI, accédez à la page Sécurité en sélectionnant le me
 <img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/77d21b26-12f2-4484-a1b7-a7a19cd7f8b4" />
 
 
-# 2) OLS (Object-Level Security)
+# 2) OLS (Object-Level Security) / SNO en fr
 
 La sécurité au niveau des objets (OLS) permet aux auteurs de modèles de sécuriser des tables ou des colonnes spécifiques à partir des visionneuses de rapports. Par exemple, une colonne qui contient des données personnelles peut être restreinte pour que seuls certains visiteurs puissent la consulter et interagir avec elle. Par ailleurs, vous pouvez également restreindre les noms d’objet et les métadonnées. Cette couche de sécurité ajoutée empêche les utilisateurs sans les niveaux d’accès appropriés de découvrir des informations personnelles critiques ou sensibles telles que les données personnelles des employés ou des documents financiers. Pour les visiteurs qui n’ont pas l’autorisation nécessaire, les tables ou les colonnes sécurisées n’existent pas.
 
@@ -85,7 +85,7 @@ Lors de la première ouverture de la vue TMDL, l’éditeur de code est vide. Vo
 
 Par défaut, l’accès à l’ensemble des tables et colonnes de modèle n’est pas limité. Vous pouvez définir cet accès sur Aucun ou Lecture. Lorsque l’accès est défini sur Aucun, les utilisateurs associés au rôle ne peuvent pas accéder à l’objet. Lorsque l’accès est défini sur Lecture, les utilisateurs associés au rôle peuvent accéder à l’objet. Lorsque vous limitez l’accès à des colonnes spécifiques, vérifiez que l’accès à la table n’est pas défini sur Aucun.
 
-Après avoir ajouté les règles OLS, vous pouvez publier le modèle dans le service Power BI. Mappez les comptes et les groupes de sécurité aux rôles à l’aide du même processus pour la SNL.
+Après avoir ajouté les règles OLS, vous pouvez publier le modèle dans le service Power BI. Mappez les comptes et les groupes de sécurité aux rôles à l’aide du même processus pour la RLS.
 
 `createOrReplace
     role 'All Employees (no HR)'
