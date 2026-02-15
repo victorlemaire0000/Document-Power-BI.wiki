@@ -88,9 +88,9 @@ Par défaut, l’accès à l’ensemble des tables et colonnes de modèle n’es
 Après avoir ajouté les règles OLS, vous pouvez publier le modèle dans le service Power BI. Mappez les comptes et les groupes de sécurité aux rôles à l’aide du même processus pour la RLS.
 
 `createOrReplace
-    role 'All Employees (no HR)'
-        tablePermission Employee
-            columnPermission Salary = none`
+        role 'All Employees (no HR)'
+              tablePermission Employee
+                    columnPermission Salary = none`
 
 6. Après avoir défini OLS pour les rôles, enregistrez vos modifications.
 
