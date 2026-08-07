@@ -4,59 +4,53 @@
 
 # Automatisation de l'envoi d'un email via Artefact Claude
 
-Étapes du flux Power Automate
-1. Créer le déclencheur HTTP
+## 1. Créer le déclencheur HTTP
 
-Ajouter l'action "Lorsqu'une requête HTTP est reçue".
+Ajouter l'action **Lorsqu'une requête HTTP est reçue**.
 
-Dans cette étape :
+- Définir le schéma JSON attendu.
+- Copier l'**URL HTTP** générée par Power Automate.
 
-Définir le schéma JSON attendu.
-Copier l'URL HTTP générée par Power Automate.
+> ⚠️ Cette URL doit être collée dans le code Claude afin que Claude puisse appeler le flux Power Automate.
 
-⚠️ Cette URL devra être collée dans le code Claude afin que Claude puisse envoyer les données vers le flux Power Automate.
+---
 
-Exemple :
+## 2. Ajouter l'action "Analyser JSON"
 
-{
-  "firstName": "Jean",
-  "lastName": "Dupont",
-  "date": "2026-08-07",
-  "time": "14:00",
-  "score": 85,
-  "maxScore": 100
-}
+Configurer l'action **Analyser JSON** avec le schéma défini précédemment.
 
-2. Configurer l'action "Analyser JSON"
+Cette étape permet de récupérer les champs transmis par Claude :
 
-Ajouter l'action Analyser JSON.
+- firstName
+- lastName
+- date
+- time
+- score
+- maxScore
 
-Cette étape permet de :
+---
 
-Lire les données reçues depuis Claude.
-Vérifier que le format est conforme au schéma défini.
-Rendre les champs disponibles dans le reste du flux.
+## 3. Ajouter l'action "Envoyer un e-mail (V2)"
 
-Champs utilisés :
+Configurer l'action Outlook **Envoyer un e-mail (V2)**.
 
-firstName
-lastName
-date
-time
-score
-maxScore
+Utiliser les champs issus de l'étape **Analyser JSON** pour construire le contenu du message.
 
-3. Ajouter l'action "Envoyer un e-mail (V2)"
+---
 
-Configurer l'action Outlook Envoyer un e-mail (V2).
+## Flux final
 
-4. Intégration avec Claude
-
-Dans le code de Claude :
-
-Récupérer l'URL HTTP du déclencheur Power Automate.
-La coller dans la variable ou le paramètre d'appel API prévu à cet effet.
-Envoyer les données au format JSON vers cette URL.
+```text
+Claude
+  ↓
+URL HTTP Power Automate
+  ↓
+Analyser JSON
+  ↓
+Envoyer un e-mail (V2)
+  ↓
+Destinataire
+``
 
 <img width="1017" height="825" alt="image" src="https://github.com/user-attachments/assets/b719f669-feeb-4e13-a06d-7895cf779474" />
 
