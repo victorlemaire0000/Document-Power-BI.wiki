@@ -50,7 +50,7 @@ Analyser JSON
 Envoyer un e-mail (V2)
   ↓
 Destinataire
-``
+```
 
 <img width="1017" height="825" alt="image" src="https://github.com/user-attachments/assets/b719f669-feeb-4e13-a06d-7895cf779474" />
 
