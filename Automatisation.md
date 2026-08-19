@@ -56,6 +56,171 @@ Destinataire
 
 <img width="999" height="853" alt="image" src="https://github.com/user-attachments/assets/c85a83c7-4681-4945-8ab6-71e8574d5477" />
 
+# Formulaire de test — webhooks
+
+Formulaire minimal pour diagnostiquer l'envoi vers Power Automate : envoi JSON réel (`Content-Type: application/json`, sans `mode:'no-cors'`), avec affichage du vrai code HTTP retourné.
+
+## Code
+
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulaire de test — webhooks</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap');
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+  font-family:"Montserrat","Helvetica Neue",Arial,sans-serif;
+  background:#001E46;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+.card{
+  width:100%;
+  max-width:420px;
+  background:#fff;
+  border-radius:16px;
+  padding:28px 24px;
+}
+h1{ font-size:19px; font-weight:800; color:#001E46; margin-bottom:6px; }
+p.sub{ font-size:13px; color:#4a5568; margin-bottom:20px; }
+label{ font-size:12px; font-weight:700; color:#003E90; text-transform:uppercase; letter-spacing:0.5px; }
+input{
+  width:100%;
+  font-family:inherit;
+  font-size:14.5px;
+  font-weight:600;
+  border:2px solid #D7E6F7;
+  border-radius:10px;
+  padding:12px 14px;
+  margin-top:8px;
+  margin-bottom:18px;
+}
+input:focus{ outline:none; border-color:#003E90; }
+button{
+  width:100%;
+  background:#003E90;
+  color:#fff;
+  border:none;
+  border-radius:12px;
+  padding:14px;
+  font-family:inherit;
+  font-size:15px;
+  font-weight:700;
+  cursor:pointer;
+}
+button:hover{ background:#0E55BB; }
+button:disabled{ opacity:0.6; cursor:default; }
+.results{ margin-top:20px; display:flex; flex-direction:column; gap:8px; }
+.result-line{
+  font-size:13px;
+  font-weight:600;
+  padding:10px 12px;
+  border-radius:8px;
+  background:#F2F9FF;
+  color:#001E46;
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+}
+.result-line.ok{ background:#E6F6EE; color:#1D8A5A; }
+.result-line.err{ background:#FDEDEC; color:#DF4440; }
+.result-line .badge{ font-weight:800; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Formulaire de test</h1>
+  <p class="sub">Teste l'envoi JSON réel (sans no-cors) vers Power Automate, et affiche le vrai code HTTP de réponse.</p>
+  <label for="nom">Nom</label>
+  <input type="text" id="nom" placeholder="Ex. Jean Dupont">
+  <button id="send-btn">Envoyer</button>
+  <div class="results" id="results"></div>
+</div>
+<script>
+// Mêmes URLs que le quiz — à garder synchronisées si elles changent.
+const RESULTS_WEBHOOK_URL = 'https://2ef14671e1e9e22dbfbcbd9482ce17.40.environment.api.powerplatform.com:443/powerautomate/automations/direct/cu/12/workflows/00132552e871441b88c56a7a36355957/triggers/manual/paths/invoke?api-version=1&sp=%2Ftriggers%2Fmanual%2Frun&sv=1.0&sig=TM-OraLA448IjZPhtL8zB3IBcFw6xTRVDVMYjyDoO5Q';
+
+function buildTestPayload(name){
+  const dateStr = new Date().toLocaleDateString('fr-BE', { day:'2-digit', month:'2-digit', year:'numeric' });
+  const timeStr = new Date().toLocaleTimeString('fr-BE', { hour:'2-digit', minute:'2-digit' });
+  return {
+    firstName: name,
+    lastName: '(test formulaire)',
+    date: dateStr,
+    time: timeStr,
+    score: 0,
+    maxScore: 0,
+    correctCount: 0,
+    totalQuestions: 0,
+    subject: 'Test formulaire-nom',
+    bodyHtml: '<p>Ceci est un envoi de test depuis formulaire-nom.</p>',
+    wrongAnswers: []
+  };
+}
+
+function addResultLine(label, text, state){
+  const el = document.createElement('div');
+  el.className = 'result-line' + (state ? ' ' + state : '');
+  el.innerHTML = '<span>' + label + '</span><span class="badge">' + text + '</span>';
+  document.getElementById('results').appendChild(el);
+}
+
+// Envoi en JSON réel (Content-Type: application/json), sans mode:'no-cors'.
+// Un preflight OPTIONS sera envoyé par le navigateur avant chaque POST ;
+// si le service en face ne le gère pas, fetch() rejette proprement (catch),
+// sans planter la page. Comme on n'utilise pas no-cors, on peut lire le
+// vrai statut HTTP renvoyé — utile pour diagnostiquer précisément.
+async function sendTo(label, url, payload){
+  try{
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    if(res.ok){
+      addResultLine(label, 'HTTP ' + res.status + ' ✓', 'ok');
+    } else {
+      addResultLine(label, 'HTTP ' + res.status, 'err');
+    }
+  }catch(e){
+    addResultLine(label, 'Échec réseau/CORS (' + e.message + ')', 'err');
+  }
+}
+
+document.getElementById('send-btn').addEventListener('click', async () => {
+  const nom = document.getElementById('nom').value.trim();
+  if(!nom) return;
+  const btn = document.getElementById('send-btn');
+  btn.disabled = true;
+  btn.textContent = 'Envoi en cours…';
+  document.getElementById('results').innerHTML = '';
+  const payload = buildTestPayload(nom);
+  await sendTo('Power Automate', RESULTS_WEBHOOK_URL, payload);
+  btn.disabled = false;
+  btn.textContent = 'Envoyer';
+});
+</script>
+</body>
+</html>
+```
+
+## Points d'attention pour que ça marche vraiment
+
+**Ne pas tester dans l'artefact Claude Desktop.** Le bac à sable des artefacts Claude bloque tout appel réseau externe, quel que soit le code. Testez ce fichier via GitHub Pages ou en ouverture locale (double-clic sur le fichier), jamais en cliquant sur l'artefact Claude lui-même — sinon vous verrez toujours "Échec réseau/CORS" même si le fix est correct.
+
+**Vérifier le preflight OPTIONS.** Sans `mode:'no-cors'`, le navigateur envoie d'abord une requête `OPTIONS` de vérification avant le vrai `POST`. Ouvrez l'onglet Network et vérifiez qu'une requête `OPTIONS` apparaît avant le `POST` vers `powerplatform.com`, avec un statut 2xx. Si cette requête `OPTIONS` échoue ou n'obtient pas les bons en-têtes `Access-Control-Allow-*`, le `POST` ne partira jamais, et le formulaire affichera "Échec réseau/CORS" avec un message d'erreur générique du navigateur (les détails précis n'apparaissent que dans la Console, pas dans le message JS).
+
+**Se fier au vrai code HTTP affiché.** Si le `POST` part mais que Power Automate renvoie encore une erreur, regardez le code affiché (ex. "HTTP 400") plutôt que de deviner — contrairement à l'ancienne version en `no-cors`, ce code est maintenant fiable.
+
+**URL dupliquée entre les deux fichiers.** L'URL Power Automate est présente à la fois dans ce formulaire et dans le quiz (`index.html`). Si vous régénérez un jour cette URL (nouveau déploiement du flow), pensez à la mettre à jour aux deux endroits.
+
 # Quiz Sécurité — Documentation
 
 Bienvenue sur le wiki du **Quiz Sécurité** (passeport sécurité ArcelorMittal / XLG).
