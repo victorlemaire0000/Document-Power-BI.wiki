@@ -52,9 +52,9 @@ Envoyer un e-mail (V2)
 Destinataire
 ```
 
-<img width="1040" height="859" alt="image" src="https://github.com/user-attachments/assets/b719f669-feeb-4e13-a06d-7895cf779474" />
+<img width="677" height="403" alt="image" src="https://github.com/user-attachments/assets/7242394c-8b40-4477-8752-86cb819a46cf" />
 
-<img width="999" height="853" alt="image" src="https://github.com/user-attachments/assets/c85a83c7-4681-4945-8ab6-71e8574d5477" />
+<img width="602" height="308" alt="image" src="https://github.com/user-attachments/assets/b818749f-53ed-4cee-ba51-5064034c9cab" />
 
 # Formulaire de test — webhooks
 
