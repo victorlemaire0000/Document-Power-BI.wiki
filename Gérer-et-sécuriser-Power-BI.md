@@ -25,9 +25,8 @@ Si vous le souhaitez, sélectionnez **Basculer vers l’éditeur DAX** pour pa
 IF (
     USERPRINCIPALNAME() IN 
         {
-            "victor.lemaire@xlg.eu",
-            "denis.lories@xlg.eu", 
-            "digital@xlg.eu"
+            "test@hotmail.com",
+            "test1@hotmail.com"
         },
     TRUE(),  // Accès global pour les utilisateurs spécifiés
     USERPRINCIPALNAME() = Roles[email]  // Filtrage standard par utilisateur
